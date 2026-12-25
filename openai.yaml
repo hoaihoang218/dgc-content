@@ -1,0 +1,7 @@
+interface:
+  display_name: "DGC Content"
+  short_description: "Nội dung DGC đúng USP, đúng mùa, hướng tới tin nhắn"
+  default_prompt: "Dùng $dgc-content để viết nội dung DGC có nỗi đau và USP rõ ràng, phù hợp mùa, dẫn về tin nhắn."
+
+policy:
+  allow_implicit_invocation: true
